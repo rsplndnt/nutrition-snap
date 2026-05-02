@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- 背景: ブランドティール -->
+  <rect width="1024" height="1024" fill="#2A9D8F"/>
+
+  <!-- ボウル/お皿のシルエット (白) -->
+  <g transform="translate(512 540)">
+    <!-- お皿の縁 (楕円) -->
+    <ellipse cx="0" cy="80" rx="320" ry="60" fill="#fff" opacity="0.95"/>
+    <!-- お皿の本体 (楕円を半分) -->
+    <path d="M -320,80 Q -320,260 0,260 Q 320,260 320,80 Z" fill="#fff" opacity="0.95"/>
+    <!-- お皿の内側影 -->
+    <ellipse cx="0" cy="80" rx="280" ry="48" fill="#E8F4F2"/>
+
+    <!-- お米/食材の小さな盛り (緑×2、オレンジ) -->
+    <circle cx="-90" cy="50" r="45" fill="#52B788"/>
+    <circle cx="100" cy="60" r="55" fill="#F4A261"/>
+    <circle cx="0" cy="20" r="40" fill="#264653"/>
+  </g>
+
+  <!-- 上部: 湯気 (3本、白) -->
+  <g stroke="#fff" stroke-width="22" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M 380 360 Q 360 290 380 240 Q 400 190 380 140"/>
+    <path d="M 512 340 Q 492 270 512 220 Q 532 170 512 120"/>
+    <path d="M 644 360 Q 624 290 644 240 Q 664 190 644 140"/>
+  </g>
+</svg>
